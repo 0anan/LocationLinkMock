@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="20dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Paste a Google Maps link or lat,lng"
+        android:textSize="18sp" android:textStyle="bold" />
+
+    <EditText android:id="@+id/linkInput"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:hint="https://maps.app.goo.gl/..."
+        android:inputType="textUri|textMultiLine" android:minLines="2" />
+
+    <Button android:id="@+id/pasteBtn"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:text="Paste from clipboard" />
+
+    <Button android:id="@+id/startBtn"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Set location" />
+
+    <Button android:id="@+id/stopBtn"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Stop (back to real location)" />
+
+    <TextView android:id="@+id/state"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp" android:textSize="16sp" android:textStyle="bold"
+        android:text="○ OFF (real location)" />
+
+    <TextView android:id="@+id/status"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:text="Idle" />
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp" android:textSize="12sp"
+        android:text="One-time setup: Settings → Developer options → Select mock location app → Location Link." />
+</LinearLayout>
